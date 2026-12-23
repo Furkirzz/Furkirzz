@@ -1,8 +1,8 @@
 ![Furkan](docs/portfolio/cover.svg)
 
-# Hi, I'm Furkan
+## About me
 
-I build software that helps people make decisions from images, constraints and simulations. My projects range from identifying ships in photographs to simulating how a single decision can change a civilization.
+I'm Furkan. I build computer vision systems, scheduling tools and simulations. I like questions that start with a small detail, like a name painted on a ship or a decision made by one person in a virtual world.
 
 **[GemiAI](https://github.com/Furkirzz/GemiAI)** &nbsp; · &nbsp; [Arduino experiments](https://github.com/Furkirzz/Arduino-Projects) &nbsp; · &nbsp; [Media tools](https://github.com/Furkirzz/ytdowloander)
 
@@ -29,7 +29,6 @@ How do you tell two nearly identical ships apart? GemiAI compares visual feature
 | --- | --- | --- |
 | World simulation | What happens when the same family makes a different choice in two timelines? | TypeScript, WebGL, Web Workers |
 | Timetabling | Can every class get its required lessons without double-booking a teacher? | Python, OR-Tools, Django |
-| Media processing | How can a browser track a long-running download on a self-hosted server? | Python, React, FFmpeg |
 
 ---
 
